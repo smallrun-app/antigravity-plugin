@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "smallrun",
+  "displayName": "SmallRun",
+  "description": "Deploy the web apps you build in Antigravity to SmallRun, then manage them: logs, rollbacks, backups, size and who can open them.",
+  "version": "0.1.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Deploy this app to SmallRun",
+    "Show the latest logs of my SmallRun app",
+    "Make my SmallRun app private"
+  ],
+  "author": {
+    "name": "SmallRun",
+    "url": "https://www.smallrun.app"
+  },
+  "homepage": "https://www.smallrun.app",
+  "repository": "https://github.com/smallrun-app/antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["deploy", "hosting", "web apps", "internal tools", "mcp"]
+}
